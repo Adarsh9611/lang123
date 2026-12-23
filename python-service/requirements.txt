@@ -1,9 +1,18 @@
 # Web server
 flask
 flask-cors
+gunicorn
+
+# Speech transcription (Sarvam AI)
+sarvamai
 
 # Text-to-speech
+edge-tts
+aiohttp
 gTTS
+
+# Sarvam managed agents
+sarvam-agents-client
 
 # HTTP requests
 requests
